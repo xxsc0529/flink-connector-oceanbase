@@ -1,0 +1,36 @@
+flink-connector-oceanbase-directload-flink2/pom.xml
+  s_940a71792c570b::t_a5260e527c4974 36-46
+flink-connector-obkv-hbase/pom.xml
+  s_940a71792c570b::t_a5260e527c4974 38-43,54-57,61-63
+  s_940a71792c570b::t_422d7aec2172ec 64-65
+flink-sql-connector-obkv-hbase-shade/pom.xml
+  s_940a71792c570b::t_a5260e527c4974 32-41
+flink-connector-oceanbase/src/test/java/com/oceanbase/connector/flink/connection/MySQLDriverCompatibilityTest.java
+  s_940a71792c570b::t_a5260e527c4974 26-36
+flink-connector-obkv-hbase2/pom.xml
+  s_940a71792c570b::t_a5260e527c4974 39-44,55-58,62-64
+  s_940a71792c570b::t_1e678ebbab41ec 65-66
+flink-connector-oceanbase-directload/pom.xml
+  s_940a71792c570b::t_a5260e527c4974 32-42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "be7f4bcf53487e24be63e5b332a13f4b26e55886",
+  "prompts": {},
+  "sessions": {
+    "s_940a71792c570b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a11e82-8673-79d2-aa32-41952a79acc8",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "xxsc0529 <xxsc0529@163.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2abb903b9f1789": 20,
+    "t_a5260e527c4974": 20,
+    "t_f4c3e02d5e0dc9": 20
+  }
+}
