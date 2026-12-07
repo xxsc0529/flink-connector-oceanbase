@@ -1,0 +1,44 @@
+docs/sink/flink-connector-oceanbase.md
+  s_940a71792c570b::t_29621413977c6f 55
+flink-sql-connector-oceanbase-flink2/pom.xml
+  s_940a71792c570b::t_29621413977c6f 76
+flink-connector-oceanbase-e2e-tests/pom.xml
+  s_940a71792c570b::t_29621413977c6f 30-31,146-147
+docs/sink/flink-connector-oceanbase_cn.md
+  s_940a71792c570b::t_29621413977c6f 55
+flink-connector-oceanbase/pom.xml
+  s_940a71792c570b::t_29621413977c6f 42-43
+flink-connector-oceanbase-flink2/pom.xml
+  s_940a71792c570b::t_29621413977c6f 47-48
+pom.xml
+  s_940a71792c570b::t_29621413977c6f 54,74-76
+flink-connector-oceanbase/src/test/java/com/oceanbase/connector/flink/connection/MySQLDriverCompatibilityTest.java
+  s_940a71792c570b::t_ce8ae3dae404d6 28
+  s_940a71792c570b::t_29621413977c6f 1-27,29-32
+flink-sql-connector-obkv-hbase/pom.xml
+  s_940a71792c570b::t_29621413977c6f 79
+flink-sql-connector-oceanbase/pom.xml
+  s_940a71792c570b::t_29621413977c6f 72
+flink-sql-connector-obkv-hbase2/pom.xml
+  s_940a71792c570b::t_29621413977c6f 79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "91bad6aeb59a46e986e9795cacdf7d928985d68e",
+  "prompts": {},
+  "sessions": {
+    "s_940a71792c570b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a11e82-8673-79d2-aa32-41952a79acc8",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "xxsc0529 <xxsc0529@163.com>"
+    }
+  },
+  "trace_turns": {
+    "t_29621413977c6f": 20,
+    "t_ce8ae3dae404d6": 20
+  }
+}
