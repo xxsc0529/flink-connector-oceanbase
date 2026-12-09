@@ -1,0 +1,61 @@
+flink-connector-oceanbase/src/main/java/com/oceanbase/connector/flink/table/OceanBaseRowDataSerializationSchema.java
+  s_940a71792c570b::t_2465d7ab7b7d92 55,60
+  s_940a71792c570b::t_805a942506a1ec 19-20,51,57-59,61-62,64,78-84
+flink-connector-oceanbase/src/test/java/com/oceanbase/connector/flink/table/OceanBaseRowDataSerializationSchemaTest.java
+  s_940a71792c570b::t_05db32e954107f 1-63,65-82
+  s_940a71792c570b::t_5a189d85fe9592 64
+flink-connector-oceanbase/src/test/java/com/oceanbase/connector/flink/sink/OceanBaseDynamicTableSinkTest.java
+  s_940a71792c570b::t_bc9311fbc6ec1d 1-41,43-49,51-70,72-98
+  s_940a71792c570b::t_8065a6907e2051 42,50,71
+flink-connector-oceanbase/src/main/java/com/oceanbase/connector/flink/OceanBaseDynamicTableSinkFactory.java
+  s_940a71792c570b::t_4b4f4f533e18c6 88
+flink-connector-oceanbase/src/main/java/com/oceanbase/connector/flink/OceanBaseConnectorOptions.java
+  s_940a71792c570b::t_4b4f4f533e18c6 31-35,83-90,122-125
+flink-connector-oceanbase/src/test/java/com/oceanbase/connector/flink/OceanBaseConnectorOptionsTest.java
+  s_940a71792c570b::t_8065a6907e2051 33
+  s_940a71792c570b::t_bc9311fbc6ec1d 1-32,34-67
+flink-connector-oceanbase/src/test/java/com/oceanbase/connector/flink/sink/OceanBaseRecordFlusherTest.java
+  s_940a71792c570b::t_bc9311fbc6ec1d 1-56,58,60-69,71-87,89-100
+  s_940a71792c570b::t_8065a6907e2051 57,59,70,88
+docs/sink/flink-connector-oceanbase.md
+  s_940a71792c570b::t_2465d7ab7b7d92 206-208
+  s_940a71792c570b::t_2a7248d5e06a78 197-205,209,385-392
+flink-connector-oceanbase/src/main/java/com/oceanbase/connector/flink/source/OceanBaseTableSourceFactory.java
+  s_940a71792c570b::t_4b4f4f533e18c6 99
+flink-connector-oceanbase/src/main/java/com/oceanbase/connector/flink/sink/OceanBaseDynamicTableSink.java
+  s_940a71792c570b::t_4b4f4f533e18c6 27,30-31,42-50
+  s_940a71792c570b::t_805a942506a1ec 70-71
+  s_940a71792c570b::t_98589ad3d1685f 51-52
+flink-connector-oceanbase/src/main/java/com/oceanbase/connector/flink/sink/OceanBaseRecordFlusher.java
+  s_940a71792c570b::t_4b4f4f533e18c6 112,114-117,133-159
+  s_940a71792c570b::t_1aa8e6e91cbd04 160
+docs/sink/flink-connector-oceanbase_cn.md
+  s_940a71792c570b::t_2a7248d5e06a78 200-208,211,387-394
+  s_940a71792c570b::t_2465d7ab7b7d92 209-210
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "81eda2b2e24aeb73e69539936f5f3c46714f213e",
+  "prompts": {},
+  "sessions": {
+    "s_940a71792c570b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a11e82-8673-79d2-aa32-41952a79acc8",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "xxsc0529 <xxsc0529@163.com>"
+    }
+  },
+  "trace_turns": {
+    "t_05db32e954107f": 25,
+    "t_2465d7ab7b7d92": 25,
+    "t_2a7248d5e06a78": 25,
+    "t_4b4f4f533e18c6": 25,
+    "t_5a189d85fe9592": 25,
+    "t_805a942506a1ec": 25,
+    "t_8065a6907e2051": 25,
+    "t_bc9311fbc6ec1d": 25
+  }
+}
